@@ -1,0 +1,71 @@
+.main-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    margin:20px 0px;
+}
+
+.texfield-css{
+    min-width: 400px !important;
+}
+
+.imp-css{
+        color: red;
+}
+
+.optional-css{
+    font-size: 12px;
+    color: gray;
+    font-weight: 500;
+}
+
+.child-box{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.listItem-css{
+        display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.title-css{
+        font-size: 20px;
+    font-weight: 700;
+    color: black;
+}
+
+.createdAt-css{
+        font-size: 12px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap:10px
+}
+.imcompleted-css{
+    color:red
+}
+.completed-css{
+    color:green
+}
+
+.list-child-box{
+        justify-content: space-between;
+    display: flex;
+}
+
+.list-main-box{
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+  border:1px solid gray;
+  border-radius: 5px;
+  padding: 20px;
+  margin:20px;
+
+}
